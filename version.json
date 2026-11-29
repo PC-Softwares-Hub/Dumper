@@ -1,7 +1,6 @@
-﻿{
-    "version": "1.1.15",
-    "mandatory": false,
-    "downloadUrl": "https://github.com/PC-Softwares-Hub/Dumper/releases/download/v1.1.15/FireHawk-Panels-Dumper.exe",
-    "sha256": "5A37CFA39CA6A2DB215E4E8591093F55262A4E877619BC882C96BD32D272B851",
-    "releaseNotes": "Update via GitHub release."
+{
+  "version": "1.0",
+  "downloadUrl": "https://github.com/PC-Softwares-Hub/Dumper/releases/download/v1/FireHawk-Panels-Dumper.exe",
+  "sha256": "B76D95514EA63BBD8D7111164063C5BE57BF824498B818D3DA7540D036E30854",
+  "releaseNotes": "New build available."
 }
